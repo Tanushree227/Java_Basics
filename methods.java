@@ -30,6 +30,12 @@ public class methods {
         return power * days;
     }
 
+    //Static Methods: a method which uses "static" keyword and belongs to the class rather than a individual object.
+    public static void displayStatic()
+    {
+        System.out.println("I'm invincible");
+    }
+
     public static void main(String[] args)
     {
         methods m = new methods();
@@ -40,5 +46,11 @@ public class methods {
         System.out.println("Your ID is: " +id);
         int eff = efficiency(3500, 30);
         System.out.println("Hits with efficiency: " +eff);
+
+        //static methods can be called without creating any objects.
+        displayStatic();
+
+        //we can call a static method directly from another staic method in the same class.
+        methods.displayStatic();
     }
 }
