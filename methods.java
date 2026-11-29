@@ -53,6 +53,18 @@ public class methods {
         return a+b+c;
     }
 
+    //Different Data Types
+    public static void display(int a)
+    {
+        System.out.println(a);
+    }
+    public static void display(String str)
+    {
+        System.out.println(str);
+    }
+
+    //
+
     public static void main(String[] args)
     {
         methods m = new methods();
@@ -76,8 +88,12 @@ public class methods {
 
         //method overloading: 1
         int add2 = add(22,12);
-        System.out.println("Result of Method Overloading with 2 different paramters: " +add2);
+        System.out.println("Result of Method Overloading calling a method with same name but with 2 different paramters: " +add2);
         int add3 = add(22,12,7);
-        System.out.println("Result of Method Overloading with 3 different parameters: " +add3);
+        System.out.println("Result of Method Overloading calling a method with same name butwith 3 different parameters: " +add3);
+
+        //method overloading: 2
+        display(3000);
+        display("IronMan");
     }
 }
