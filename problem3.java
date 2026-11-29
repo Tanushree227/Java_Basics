@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class problem3 {
-    public void main(String[] args)
+    public static void main(String[] args)
     {
         Scanner sc = new Scanner(System.in);
 
@@ -22,7 +22,23 @@ public class problem3 {
         switch (choice)
         {
             case 1:
-                System.out.print("Fuel consumed");
+                System.out.print("\nEnter the Fuel consumed(in litres): ");
+                double fuelInput = sc.nextDouble();
+                double estimatedDistance = fuelInput * avgFuel;
+                System.out.printf("Estimated distance = %f%n", estimatedDistance);
+                break;
+
+            case 2:
+                System.out.print("\n Enter the distance(in Kms): ");
+                double distanceInput = sc.nextDouble();
+                double estimatedFuel = distanceInput / avgFuel;
+                System.out.printf("Estimated fuel = %f%n");
+                break;
+
+            case 0:
+                System.exit(0);
+            default:
+                System.out.println("Invalid choice!");
         }
     }
 }
