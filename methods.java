@@ -33,7 +33,24 @@ public class methods {
     //Static Methods: a method which uses "static" keyword and belongs to the class rather than a individual object.
     public static void displayStatic()
     {
-        System.out.println("I'm invincible");
+        System.out.println("I'm inevitable");
+    }
+
+    //Non-Static Methods: a method which do not use 'static' keyword and belongs to object of the class.
+    public void displayNonStatic()
+    {
+        System.out.println("And.. I'm... Iron Man");
+    }
+
+    //Method Overloading: defining multiple methods with same name but different parameters
+    //Different number of parameters
+    public static int add(int a, int b)
+    {
+        return a+b;
+    }
+    public static int add(int a, int b, int c)
+    {
+        return a+b+c;
     }
 
     public static void main(String[] args)
@@ -52,5 +69,15 @@ public class methods {
 
         //we can call a static method directly from another staic method in the same class.
         methods.displayStatic();
+
+        //we create an object of the Main class, and we invoke the non - static method using that object.
+        methods obj = new methods();
+        obj.displayNonStatic();
+
+        //method overloading: 1
+        int add2 = add(22,12);
+        System.out.println("Result of Method Overloading with 2 different paramters: " +add2);
+        int add3 = add(22,12,7);
+        System.out.println("Result of Method Overloading with 3 different parameters: " +add3);
     }
 }
