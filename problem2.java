@@ -11,5 +11,6 @@ public class problem2 {
             fee = fee + increase;
             System.out.println("The fee after "+i+" year = " +fee);
         }
+        sc.close();
     }
 }

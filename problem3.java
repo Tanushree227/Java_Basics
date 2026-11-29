@@ -32,7 +32,7 @@ public class problem3 {
                 System.out.print("\n Enter the distance(in Kms): ");
                 double distanceInput = sc.nextDouble();
                 double estimatedFuel = distanceInput / avgFuel;
-                System.out.printf("Estimated fuel = %f%n");
+                System.out.printf("Estimated fuel = %f%n", estimatedFuel);
                 break;
 
             case 0:
@@ -40,5 +40,6 @@ public class problem3 {
             default:
                 System.out.println("Invalid choice!");
         }
+        sc.close();
     }
 }

@@ -23,5 +23,6 @@ public class problem1 {
         } else {
             System.out.println("Obese");
         }
+        sc.close();
     }
 }
