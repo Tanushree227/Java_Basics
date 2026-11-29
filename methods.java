@@ -63,7 +63,15 @@ public class methods {
         System.out.println(str);
     }
 
-    //
+    //Different order of parameters
+    public static void display(int a, String str)
+    {
+        System.out.println("Hi, I'm "+str+" and I have a message for you that I love you "+a);
+    }
+    public static void display(String str, int a)
+    {
+        System.out.println("Hi, I'm "+str+" and I have a message for you that I love you "+a);
+    }
 
     public static void main(String[] args)
     {
@@ -95,5 +103,9 @@ public class methods {
         //method overloading: 2
         display(3000);
         display("IronMan");
+
+        //method overloading: 3
+        display(3000, "Iron Man");
+        display("Iron Man", 3000);
     }
 }
