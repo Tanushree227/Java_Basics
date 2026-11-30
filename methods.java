@@ -1,3 +1,19 @@
+class Avengers
+{
+    void display()
+    {
+        System.out.println("Avengers... Assemble");
+    }
+}
+
+class IronMan extends Avengers
+{
+    void display()
+    {
+        System.out.println("And...I'm.. Iron Man");
+    }
+}
+
 public class methods {
     public void display()
     {
@@ -107,5 +123,8 @@ public class methods {
         //method overloading: 3
         display(3000, "Iron Man");
         display("Iron Man", 3000);
+
+        IronMan obj1 = new IronMan();
+        obj1.display();
     }
 }
