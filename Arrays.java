@@ -22,7 +22,7 @@ public class Arrays {
         }
         System.out.println();
 
-        //Initializing and Traversing in an user input array
+        //Initializing and Traversing in a user input array
         int[] arr = new int[5];
         System.out.println("Enter elements in an array: ");
         for(int i = 0; i < arr.length; i++)
